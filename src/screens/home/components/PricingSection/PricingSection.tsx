@@ -23,7 +23,7 @@ const CARDS = [
     features: [
       'Advanced agentic analysis workflow with deep internal quality checks',
       'Supports both Design (DFMEA) & Process (PFMEA)',
-      'Supports input formats: PDF, JPEG, WebP, CSV, XLSX, XLS, TXT',
+      'Supports input formats: PDF, PNG, JPEG, WebP, CSV, XLSX, XLS, ODS, DOCX, DOC, TXT',
       'Industry-aligned downloadable Excel output & email delivery',
       'Customer support backed by Quality Engineers',
       'Generate up to 200 complete fmea entries in a single run',

@@ -82,9 +82,9 @@ const AboutOurProduct = () => {
         <h3 text="18px">File Formats</h3>
 
         <p>
-          The application supports PDF, CSV, TXT, XLSX, and image files.
-          However, <span font="semibold">PDF</span> format is strongly
-          recommended.
+          The application supports PDF, CSV, TXT, XLSX, XLS, ODS, DOCX, DOC, and
+          image files. However, <span font="semibold">PDF</span> format is
+          strongly recommended.
         </p>
 
         <p>
@@ -112,7 +112,7 @@ const AboutOurProduct = () => {
 
         <p>
           To preserve deep contextual reasoning, each analysis run currently
-          supports up to <span font="semibold">100,000 tokens</span>, equivalent
+          supports up to <span font="semibold">300,000 tokens</span>, equivalent
           to
           <span font="semibold"> approximately 300-400 pages</span> of typical
           technical documentation.{' '}
@@ -357,7 +357,7 @@ const AboutOurProduct = () => {
 
         <p>
           The application supports up to{' '}
-          <span font="semibold">100,000 tokens per analysis run</span>, which is
+          <span font="semibold">300,000 tokens per analysis run</span>, which is
           sufficient for most real-world projects. Token usage per document is
           visible to the user.
         </p>

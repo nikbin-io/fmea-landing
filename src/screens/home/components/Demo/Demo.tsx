@@ -169,7 +169,8 @@ const Demo = () => {
                   rounded="lg"
                   w="full">
                   <p text="gray-dark xs center">
-                    Supported: pdf, jpg, jpeg, webp, csv, txt, xlsx, xls
+                    Supported: pdf, png, jpg, jpeg, webp, csv, txt, xlsx, xls,
+                    ods, docx, doc
                   </p>
 
                   {(isPfmea ? PFMEA_DOCS : DFMEA_DOCS).map((doc) => (
